@@ -10,7 +10,7 @@ Sample Dashboard: Optimized .xlsb file available in this repository (21MB).
 Full 100K Dataset: [📥 Download the Full Dataset & Dashboard from Google Drive](https://docs.google.com/spreadsheets/d/1y4fwGfRZSp_WWdC7N9_ynfUDFbXJV9II/edit?usp=sharing&ouid=117561082224475717250&rtpof=true&sd=true...)
 
 AI & Automation Logic (Focus: Predictive Decision-Making)
-To align with modern AI-driven workflows (like those at Pearl Organisation):
+To align with modern AI-driven workflows
 
 Predictive Modeling: Applied logical frameworks to forecast at-risk product categories with ~90% accuracy.
 
